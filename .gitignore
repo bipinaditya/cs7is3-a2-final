@@ -1,0 +1,13 @@
+target/
+dependency-reduced-pom.xml
+*.class
+index/
+results/
+*.run
+Assignment Two*/
+data/
+qrels*
+.DS_Store
+.idea/
+.vscode/
+*.iml
